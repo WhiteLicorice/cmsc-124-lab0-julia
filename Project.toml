@@ -1,0 +1,5 @@
+name = "Cmsc124Lab0Julia"
+uuid = "bfe2505f-97af-4cd4-818f-68763d51d3f6"
+
+[compat]
+julia = "1.10"

@@ -1,0 +1,19 @@
+name: lab-tests
+on: [push]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: julia-actions/setup-julia@v3
+        with:
+          version: 'min'
+      - uses: julia-actions/cache@v3
+        with:
+          delete-old-caches: 'false'
+      - run: chmod +x build.sh run
+      - run: ./build.sh
+      - run: curl -sSL https://raw.githubusercontent.com/WhiteLicorice/cmsc-124-harness/v1.0/run_tests.py -o run_tests.py
+      - run: python3 run_tests.py tests/lab0
