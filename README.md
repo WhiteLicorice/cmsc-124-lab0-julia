@@ -1,6 +1,6 @@
 # CMSC 124 Lab 0 reference template: Julia
 
-A finished Lab 0 project in Julia, kept as a reference. It's here for two reasons: to give you a known-good file layout when your own setup is stuck, and to give me a small real project to check the commands printed in the Lab 0 manual against.
+A finished Lab 0 project in Julia, kept as a reference. It's here for two reasons: to give you a known-good file layout when your own setup is stuck, and to give me a small project to check the commands printed in the Lab 0 manual against.
 
 The program is deliberately boring. `run` takes one UTF-8 source-file path and copies that file to standard output. A missing or unreadable path prints a diagnostic on standard error and exits 65. That's enough to exercise argument passing, file reading, stdout, exit codes, the build artifact, the test manifest, and the toolchain, without pretending to be an interpreter.
 
@@ -32,7 +32,7 @@ julia version 1.10.11 (GitHub Actions, resolved by version: 'min')
 
 **Ubuntu, 30 July 2026.** The committed `.github/workflows/test.yml` runs green on `ubuntu-latest` against `cmsc-124-harness/v1.0`, reporting `1/1 tests passed`. `version: 'min'` resolves the earliest release allowed by `[compat]`, which is the 1.10 line.
 
-**Installation routes.** The Windows, Linux, and macOS install commands in the manual's Julia section were audited against official documentation and live package-manager metadata on 30 July 2026 (the Microsoft Store identifier `9NJNWW8PVKMN` resolves to Julia, published by JuliaHub, Inc.; `https://install.julialang.org` answers). They were **not** exercised on a freshly imaged machine, so treat them as verified-on-paper rather than verified-end-to-end.
+**Installation routes.** The Windows, Linux, and macOS install commands in the manual's Julia section were audited against official documentation and live package-manager metadata on 30 July 2026 (the Microsoft Store identifier `9NJNWW8PVKMN` resolves to Julia, published by JuliaHub, Inc., and `https://install.julialang.org` answers). They were **not** exercised on a freshly imaged machine, so treat them as verified-on-paper rather than verified-end-to-end.
 
 **Known limitation.** Because `Project.toml` carries a `name` and `uuid`, Julia treats this directory as a package, and `Pkg.instantiate()` insists on a matching module file. That's why `src/Cmsc124Lab0Julia.jl` sits alongside `src/main.jl`. If you rename the project, rename that file to match. The Windows run used an official portable Julia archive rather than the Microsoft Store package, so the installer itself wasn't exercised.
 
