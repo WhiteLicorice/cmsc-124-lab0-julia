@@ -30,7 +30,7 @@ julia version 1.12.6 (Windows host)
 julia version 1.10.11 (GitHub Actions, resolved by version: 'min')
 ```
 
-**Ubuntu, 30 July 2026.** The committed `.github/workflows/test.yml` runs green on `ubuntu-latest` against `cmsc-124-harness/v1.0`, reporting `1/1 tests passed`. `version: 'min'` resolves the earliest release allowed by `[compat]`, which is the 1.10 line.
+**Ubuntu, 5 August 2026.** The committed `.github/workflows/test.yml` runs green on `ubuntu-latest` against `cmsc-124-harness/v1.1`, reporting `1/1 tests passed`. It last ran green against `v1.0` on 30 July 2026, before the harness pin moved. `version: 'min'` resolves the earliest release allowed by `[compat]`, which is the 1.10 line.
 
 **Installation routes.** The Windows, Linux, and macOS install commands in the manual's Julia section were audited against official documentation and live package-manager metadata on 30 July 2026 (the Microsoft Store identifier `9NJNWW8PVKMN` resolves to Julia, published by JuliaHub, Inc., and `https://install.julialang.org` answers). They were **not** exercised on a freshly imaged machine, so treat them as verified-on-paper rather than verified-end-to-end.
 
