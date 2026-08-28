@@ -1,8 +1,8 @@
 # CMSC 124 Lab 0 reference template: Julia
 
-A finished Lab 0 project in Julia, kept as a reference. It's here for two reasons: to give you a known-good file layout when your own setup is stuck, and to give me a small project to check the commands printed in the Lab 0 manual against.
+A finished Lab 0 project in Julia, kept as a reference. It's here to give you a known-good file layout when your own setup is stuck, and to give me a small project to check the commands printed in the Lab 0 manual against.
 
-The program is deliberately boring. `run` takes one UTF-8 source-file path and copies that file to standard output. A missing or unreadable path prints a diagnostic on standard error and exits 65. That's enough to exercise argument passing, file reading, stdout, exit codes, the build artifact, the test manifest, and the toolchain, without pretending to be an interpreter.
+The program is boring. `run` takes one UTF-8 source-file path and copies that file to standard output. A missing or unreadable path prints a diagnostic on standard error and exits 65. That's enough to exercise argument passing, file reading, stdout, exit codes, the build artifact, the test manifest, and the toolchain, without pretending to be an interpreter.
 
 ## Try it
 
